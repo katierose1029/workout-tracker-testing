@@ -1,0 +1,3988 @@
+{
+ "At_Home_Workout": [
+  {
+   "section": "Upper Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Arm Circles",
+     "exercises": [
+      "Arm Circles",
+      "Arm Circles"
+     ],
+     "note": "\"warm up\""
+    },
+    {
+     "type": "single",
+     "name": "Superband Dislocates"
+    },
+    {
+     "type": "single",
+     "name": "Band Pull Apart"
+    },
+    {
+     "type": "single",
+     "name": "Ipsilateral Bird Dog"
+    },
+    {
+     "type": "single",
+     "name": "Cat-Cow Pose"
+    }
+   ]
+  },
+  {
+   "section": "Upper Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Standing Back Extension And Flexion",
+      "Lat and Shoulder Stretch",
+      "Tricep Stretch"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 10,
+     "label": "20 Minute Run / Walk",
+     "exercises": [
+      "Running",
+      "Walking"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 1,
+     "label": "Dynamic Warm Up",
+     "exercises": [
+      "Hamstring Foam Rolling",
+      "Glute Foam Rolling",
+      "Peroneal Foam Rolling",
+      "Quad Foam Rolling"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "single",
+     "name": "Lying Hip and Glute Stretch"
+    },
+    {
+     "type": "single",
+     "name": "Standing Hip Flexor & Quad Stretch"
+    },
+    {
+     "type": "single",
+     "name": "Hamstring Stretch on Box"
+    },
+    {
+     "type": "single",
+     "name": "Standing Hamstring Stretch"
+    },
+    {
+     "type": "single",
+     "name": "Bike"
+    }
+   ]
+  },
+  {
+   "section": "Full Body Warm Up",
+   "items": [
+    {
+     "type": "single",
+     "name": "Full Body Warm Up"
+    }
+   ]
+  },
+  {
+   "section": "Full Body Cool Down",
+   "items": [
+    {
+     "type": "single",
+     "name": "Full Body Cool Down"
+    }
+   ]
+  },
+  {
+   "section": "Mon: Upper",
+   "items": [
+    {
+     "type": "single",
+     "name": "Ipsilateral Bird Dog"
+    },
+    {
+     "type": "single",
+     "name": "Bicycle Twisting"
+    },
+    {
+     "type": "superset",
+     "rounds": 1,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Upright Row",
+      "Bent Arms Dumbbell Lateral Raise"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "High Row, Dumbbell",
+      "Standing Dumbbell Bicep Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Bench Press",
+      "Bent Over Dumbbell Tricep Kickback"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Tue: Rest Day / Meditation / Yoga",
+   "items": [
+    {
+     "type": "single",
+     "name": "Yoga - Hear & Heart - 25 min"
+    },
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Walking"
+    }
+   ]
+  },
+  {
+   "section": "Wed: Lower",
+   "items": [
+    {
+     "type": "single",
+     "name": "Knee Banded DB Hip Thrusts"
+    },
+    {
+     "type": "single",
+     "name": "Walking Lunge, Twist"
+    },
+    {
+     "type": "superset",
+     "rounds": 1,
+     "label": "Superset",
+     "exercises": [
+      "Close Stance Front Squat, Dumbbell",
+      "Leg Raise Lunge"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 1,
+     "label": "Superset",
+     "exercises": [
+      "Single Leg Dumbbell Deadlift",
+      "Elevated Banded Glute Bridge"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Goodmorning to Squat, Dumbbell",
+      "Banded Standing Hip Abduction"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Thurs: Rest Day / Meditation / Yoga",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Joy 20 min"
+    },
+    {
+     "type": "single",
+     "name": "Walking"
+    }
+   ]
+  },
+  {
+   "section": "Fri: Full Body",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Butter\ufb02y Glute Bridge",
+      "Marching Glute Bridge"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Squat",
+      "Kettlebell Swing"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Circles",
+      "Standing Bent Over Dumbbell Rear Delt Fly"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Single leg Bicep Curl",
+      "Weighted Crunch"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Sat: Rest Day / Meditation / Yoga",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Core Power - 23 min"
+    }
+   ]
+  },
+  {
+   "section": "Sun: Walk",
+   "items": [
+    {
+     "type": "single",
+     "name": "Walking"
+    }
+   ]
+  }
+ ],
+ "Month_1": [
+  {
+   "section": "Upper Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Arm Circles",
+      "Arm Circles"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Superband Dislocates"
+    },
+    {
+     "type": "single",
+     "name": "Band Pull Apart"
+    },
+    {
+     "type": "single",
+     "name": "Ipsilateral Bird Dog"
+    },
+    {
+     "type": "single",
+     "name": "Cat-Cow Pose"
+    }
+   ]
+  },
+  {
+   "section": "Upper Body Cool Down",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Standing Back Extension And Flexion",
+      "Tricep Stretch",
+      "Lat and Shoulder Stretch"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Hamstring Foam Rolling",
+      "Glute Foam Rolling",
+      "Peroneal Foam Rolling",
+      "Quad Foam Rolling"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Banded Squat Holds"
+    },
+    {
+     "type": "single",
+     "name": "Diagonal Band Walk"
+    },
+    {
+     "type": "single",
+     "name": "Lateral Band Walk"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Cool Down",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Static Stretches",
+     "exercises": [
+      "Hip Flexor Stretch",
+      "Lying Hip and Glute Stretch",
+      "Standing Hip Flexor & Quad Stretch",
+      "Hamstring Stretch on Box",
+      "Standing Hamstring Stretch"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "A: Upper Body (Push)",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Exercise Ball Dumbbell Bench Press",
+      "Stability Ball Chest Fly"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Swiss ball Military Press",
+      "Swiss Ball Overhead Tricep Extension"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Single leg lateral shoulder raises",
+      "Bench Dip"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Standing Dumbbell Front Raise",
+      "Single Arm Overhead Tricep Extension"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Plank Shoulder Taps",
+      "Straight Leg Toe Touch (Floor Toe Reach)",
+      "Hollow Body Hold"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "B: Meditation & Yoga",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga For Beginners - 40 min"
+    }
+   ]
+  },
+  {
+   "section": "C: Lower Body (Hamstrings)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Barbell Good Morning"
+    },
+    {
+     "type": "single",
+     "name": "Barbell Hip Thrust"
+    },
+    {
+     "type": "single",
+     "name": "1 Kettlebell Sumo Deadlift"
+    },
+    {
+     "type": "single",
+     "name": "45 Degree Wide Stance Leg Press"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Stability Ball Bent Knee Glute Bridge",
+      "Exercise Ball Leg Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Booty Finisher",
+     "exercises": [
+      "Single Leg Glute Bridge",
+      "Glute Kickback",
+      "Fire Hydrant"
+     ],
+     "note": "\"15 Reps Pet Leg\""
+    }
+   ]
+  },
+  {
+   "section": "D: Meditation & Pilates",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Pilates - Full Body -20 Min"
+    }
+   ]
+  },
+  {
+   "section": "E: Upper Body (Pull)",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "One Arm Dumbbell Bent Over Row",
+      "Standing Dumbbell Hammer Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Cable Bent Over Row",
+      "Cable Bicep Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Seated Cable Row",
+      "Standing Bent Over Dumbbell Rear Delt Fly"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Single leg Bicep Curl",
+      "Machine Assisted Pull Up"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Exercise Ball Crunch",
+      "Stability Ball Russian Twist",
+      "Plank"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "F: Meditation & Yoga",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Self Love - 50 min"
+    }
+   ]
+  },
+  {
+   "section": "G. Cross-Fit 1x a week",
+   "items": [
+    {
+     "type": "single",
+     "name": "Treadmill Sprint"
+    }
+   ]
+  },
+  {
+   "section": "Cardio: 12k steps each day",
+   "items": [
+    {
+     "type": "single",
+     "name": "Walking"
+    }
+   ]
+  }
+ ],
+ "Month_10": [
+  {
+   "section": "Upper Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Arm Circles",
+     "exercises": [
+      "Arm Circles",
+      "Arm Circles"
+     ],
+     "note": "\"warm up\""
+    },
+    {
+     "type": "single",
+     "name": "Superband Dislocates"
+    },
+    {
+     "type": "single",
+     "name": "Band Pull Apart"
+    },
+    {
+     "type": "single",
+     "name": "Ipsilateral Bird Dog"
+    },
+    {
+     "type": "single",
+     "name": "Cat-Cow Pose"
+    }
+   ]
+  },
+  {
+   "section": "Upper Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Standing Back Extension And Flexion",
+      "Lat and Shoulder Stretch",
+      "Tricep Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Rowing Machine"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 1,
+     "label": "Dynamic Warm Up",
+     "exercises": [
+      "Hamstring Foam Rolling",
+      "Glute Foam Rolling",
+      "Peroneal Foam Rolling",
+      "Quad Foam Rolling",
+      "Hip Flexor Stretch",
+      "Bodyweight Lunge",
+      "Fire Hydrant"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Pelvic Tuck"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Lying Hip and Glute Stretch",
+      "Standing Hip Flexor & Quad Stretch",
+      "Hamstring Stretch on Box",
+      "Standing Hamstring Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Bike"
+    }
+   ]
+  },
+  {
+   "section": "A: Upper Body (Push)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Standing One Arm Arnold Press"
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Front Raise Crossover Lateral",
+      "Raise",
+      "Dumbbell Upright Row"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Cable Chest Press",
+      "Seated Cable Fly"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "One Arm Landmine Shoulder",
+      "Press",
+      "Leaning Dumbbell Lateral Raise"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Cable Tricep Kickback",
+      "Low to High Cable Chop"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "B: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Core Power - 23 min"
+    }
+   ]
+  },
+  {
+   "section": "C: Legs (Quad Focus)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Low Bar Squat"
+    },
+    {
+     "type": "single",
+     "name": "Leg Press"
+    },
+    {
+     "type": "single",
+     "name": "Dumbbell Step Up"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Reverse Lunge",
+      "Banded Bodyweight Squat"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Cable Squat",
+      "Cable Squat Walks"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Leg Extension"
+    }
+   ]
+  },
+  {
+   "section": "D: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Restorative - 30 min"
+    }
+   ]
+  },
+  {
+   "section": "E: Upper Body (Pull)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Rack Pull"
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Machine Rear Delt Fly",
+      "Standing Dumbbell Hammer",
+      "Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Close Grip Cable Pull Down",
+      "Inverted Row"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Seated Cable Row",
+      "Machine Assisted Pull Up"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Machine Low Row",
+      "Bicycle Twisting"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "F: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Core Power - 23 min"
+    }
+   ]
+  },
+  {
+   "section": "G: Lower Body (Glute)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Deadlift"
+    },
+    {
+     "type": "single",
+     "name": "Angled Leg Press, Sumo"
+    },
+    {
+     "type": "single",
+     "name": "Single leg glute leg press"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Landmine Romanian Deadlift",
+      "Plie Squat"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Cable Side Lunge",
+      "Cable Glute Kickback"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Machine Lying Leg Curl"
+    }
+   ]
+  }
+ ],
+ "Month_11": [
+  {
+   "section": "Upper Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Arm Circles",
+     "exercises": [
+      "Arm Circles",
+      "Arm Circles"
+     ],
+     "note": "\"warm up\""
+    },
+    {
+     "type": "single",
+     "name": "Superband Dislocates"
+    },
+    {
+     "type": "single",
+     "name": "Band Pull Apart"
+    },
+    {
+     "type": "single",
+     "name": "Ipsilateral Bird Dog"
+    },
+    {
+     "type": "single",
+     "name": "Cat-Cow Pose"
+    }
+   ]
+  },
+  {
+   "section": "Upper Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Standing Back Extension And",
+      "Flexion",
+      "Lat and Shoulder Stretch",
+      "Tricep Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Treadmill Power Walk"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 1,
+     "label": "Dynamic Warm Up",
+     "exercises": [
+      "Hamstring Foam Rolling",
+      "Glute Foam Rolling",
+      "Peroneal Foam Rolling",
+      "Quad Foam Rolling",
+      "Hip Flexor Stretch",
+      "Bodyweight Lunge",
+      "Fire Hydrant"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Pelvic Tuck"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Lying Hip and Glute Stretch",
+      "Standing Hip Flexor & Quad",
+      "Stretch",
+      "Hamstring Stretch on Box",
+      "Standing Hamstring Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Bike"
+    }
+   ]
+  },
+  {
+   "section": "A: Upper Body (Push)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Front Raise Crossover Lateral Raise 3 sets"
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Seated Dumbbell Press",
+      "Shoulder Skiers, Dumbbell"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Incline Dumbbell Bench Press",
+      "Dumbbell Pullover"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Incline Dumbbell Front Raise",
+      "Bent Over Dumbbell Tricep Kickback"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Reverse Plank",
+      "Knees Side Plank"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "B: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Self Love - 50 min"
+    }
+   ]
+  },
+  {
+   "section": "C: Legs (Quad Focus)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Leg Extension"
+    },
+    {
+     "type": "single",
+     "name": "Heel Elevated Squat"
+    },
+    {
+     "type": "single",
+     "name": "Dumbbell Step Up"
+    },
+    {
+     "type": "single",
+     "name": "Goblet Lateral Step Down"
+    },
+    {
+     "type": "single",
+     "name": "Bodyweight Pistol Squat"
+    },
+    {
+     "type": "single",
+     "name": "Machine Hip Abduction"
+    },
+    {
+     "type": "single",
+     "name": "Wall Ball"
+    }
+   ]
+  },
+  {
+   "section": "D: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Deep Stretch - 45 min"
+    }
+   ]
+  },
+  {
+   "section": "E: Upper Body (Pull)",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Cable Upright Row",
+      "Cable Bicep Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Seated Wide Grip Cable Row",
+      "Cable Rope Tricep Extension"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Lying Dumbbell Tricep",
+      "Extension",
+      "Incline Dumbbell Bicep Curl"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Machine Assisted Pull Up"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Plank Pull Through",
+      "Ab Walkout"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "F: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Yin Yan - 50 mins"
+    }
+   ]
+  },
+  {
+   "section": "G: Lower Body (Glute)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Banded Squat Step Out"
+    },
+    {
+     "type": "single",
+     "name": "Barbell Hip Thrust"
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Cable Glute Kickback",
+      "Cable Hip Abduction"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Barbell Lateral Lunge"
+    },
+    {
+     "type": "single",
+     "name": "Frog Pump, Dumbbell"
+    },
+    {
+     "type": "single",
+     "name": "Machine Lying Leg Curl"
+    }
+   ]
+  }
+ ],
+ "Month_2": [
+  {
+   "section": "Upper Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Arm Circles",
+     "exercises": [
+      "Arm Circles",
+      "Arm Circles"
+     ],
+     "note": "\"warm up\""
+    },
+    {
+     "type": "single",
+     "name": "Superband Dislocates"
+    },
+    {
+     "type": "single",
+     "name": "Band Pull Apart"
+    },
+    {
+     "type": "single",
+     "name": "Ipsilateral Bird Dog"
+    },
+    {
+     "type": "single",
+     "name": "Cat-Cow Pose"
+    }
+   ]
+  },
+  {
+   "section": "Upper Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Standing Back Extension And Flexion",
+      "Lat and Shoulder Stretch",
+      "Tricep Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Walking"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 1,
+     "label": "Dynamic Warm Up",
+     "exercises": [
+      "Hamstring Foam Rolling",
+      "Glute Foam Rolling",
+      "Peroneal Foam Rolling",
+      "Quad Foam Rolling"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Banded Squat Holds"
+    },
+    {
+     "type": "single",
+     "name": "Diagonal Band Walk"
+    },
+    {
+     "type": "single",
+     "name": "Lateral Band Walk"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Lying Hip and Glute Stretch",
+      "Standing Hip Flexor & Quad Stretch",
+      "Hamstring Stretch on Box",
+      "Standing Hamstring Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Stairmaster"
+    }
+   ]
+  },
+  {
+   "section": "A: Upper Body (Push)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Bench Press"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Incline Dumbbell Bench Press",
+      "Incline Dumbbell Twist Fly"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Lying Tricep Extension"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Standing High to Low Cable Fly",
+      "Cable One Arm Tricep Extension"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Seated Dumbbell Press"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "One Arm Dumbbell Lateral Raise",
+      "Plate Front Raise"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Close Grip Push Up",
+      "Plank Twist"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "B: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga to Feel Your Best - 23 min"
+    }
+   ]
+  },
+  {
+   "section": "C: Legs (Quad Focus)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Squat"
+    },
+    {
+     "type": "single",
+     "name": "Leg Press"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Bulgarian Split Squat",
+      "Dumbbell Jump Squat"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Smith Machine Lunge"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Cable Squat",
+      "Leg Extension"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Machine Hip Abduction",
+      "Machine Hip Adduction"
+     ],
+     "note": "\"Heavy weight for both exercises\""
+    }
+   ]
+  },
+  {
+   "section": "D: Rest / Pilates / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Pilates - Cardio & Abs - 25 Mins"
+    }
+   ]
+  },
+  {
+   "section": "E: Upper Body (Pull)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Barbell Bent Over Row"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Palm Rotational Bent Over Row",
+      "Standing Bent Over Dumbbell Rear Delt Fly"
+     ],
+     "note": "\"Moderate weight for both exercises\""
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Barbell Bicep Drag Curl",
+      "Standing Alternating Hammer Curls"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Wide Grip Pull Down"
+    },
+    {
+     "type": "single",
+     "name": "Machine Row"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Curl to Press",
+      "Trap 3 Raise"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "F: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Restorative - 30 min"
+    }
+   ]
+  },
+  {
+   "section": "G: Leg (Hamstring)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Sumo Deadlift"
+    },
+    {
+     "type": "single",
+     "name": "Dumbbell Deadlift"
+    },
+    {
+     "type": "single",
+     "name": "Barbell Hip Thrust"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Single Leg Dumbbell Deadlift",
+      "Resistance band sumo squat"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Pull Through",
+      "Machine Lying Leg Curl"
+     ],
+     "note": "\"Moderate to heavy weight for both exercises\""
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Glute Kickback",
+      "Fire Hydrant",
+      "Marching Glute Bridge"
+     ],
+     "note": "\"Complete reps assigned for each leg\""
+    }
+   ]
+  }
+ ],
+ "Month_3": [
+  {
+   "section": "Upper Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Arm Circles",
+     "exercises": [
+      "Arm Circles",
+      "Arm Circles"
+     ],
+     "note": "\"warm up\""
+    },
+    {
+     "type": "single",
+     "name": "Superband Dislocates"
+    },
+    {
+     "type": "single",
+     "name": "Band Pull Apart"
+    },
+    {
+     "type": "single",
+     "name": "Ipsilateral Bird Dog"
+    },
+    {
+     "type": "single",
+     "name": "Cat-Cow Pose"
+    }
+   ]
+  },
+  {
+   "section": "Upper Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Standing Back Extension And Flexion",
+      "Lat and Shoulder Stretch",
+      "Tricep Stretch"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 10,
+     "label": "Superset",
+     "exercises": [
+      "Running",
+      "Walking"
+     ],
+     "note": "\"20 Minutes, Run for 2 mins, followed by a 1 min fast paced walk, repeat for 20 mins\""
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 1,
+     "label": "Dynamic Warm Up",
+     "exercises": [
+      "Hamstring Foam Rolling",
+      "Glute Foam Rolling",
+      "Peroneal Foam Rolling",
+      "Quad Foam Rolling"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Lying Hip and Glute Stretch",
+      "Standing Hip Flexor & Quad Stretch",
+      "Hamstring Stretch on Box",
+      "Standing Hamstring Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Bike"
+    }
+   ]
+  },
+  {
+   "section": "A: Upper Body (Push)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Push Press"
+    },
+    {
+     "type": "single",
+     "name": "Machine Chest Press"
+    },
+    {
+     "type": "single",
+     "name": "Machine Fly"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Standing Arnold Press",
+      "Bent Over Dumbbell Tricep Kickback"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "4 Ways Lateral Raise",
+      "Dumbbell Circles"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Medicine Ball Jumping Jack",
+      "Overhead Medicine Ball Figure 8 Slam",
+      "Plank Lateral Raise",
+      "Plank"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "B: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Hear & Heart - 25 min"
+    }
+   ]
+  },
+  {
+   "section": "C: Lower Body (Quad Focus)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Barbell Thruster"
+    },
+    {
+     "type": "single",
+     "name": "Squat"
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "One Arm Dumbbell Snatch",
+      "Dumbbell Jump Squat"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Front Squat",
+      "Pulse Lunge"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Goblet Squat",
+      "Leg Raise Lunge"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Burpee",
+      "Wall Sit"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "D: Rest / Pilates / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Pilates - Energizing - 25 Mins"
+    }
+   ]
+  },
+  {
+   "section": "E: Upper Body (Pull)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Rack Pull"
+    },
+    {
+     "type": "single",
+     "name": "Hang High Pull"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "One Arm Dumbbell Bent Over Row",
+      "Box Jump Over"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Incline Dumbbell Row",
+      "Incline Dumbbell Bicep Curl",
+      "Rotating Mountain Climber"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Cable Bent Over Row",
+      "Low to High Cable Chop"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Banded Straight Arm Pull Down",
+      "Pronated 90 Degree Band Pull Apart"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Plank Pull Through",
+      "Squat and Press, Medicine Ball",
+      "Pop Jacks"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "F: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Deep Stretch - 45 min"
+    }
+   ]
+  },
+  {
+   "section": "G: Leg (Hamstring)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Dumbbell Hang Clean"
+    },
+    {
+     "type": "single",
+     "name": "Deadlift"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Smith Machine Sumo Squat",
+      "Resistance band sumo squat"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Barbell Hip Thrust",
+      "Jumping Lunge"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Cable Side Lunge",
+      "Cable Glute Kickback"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Reverse Hyperextension"
+    }
+   ]
+  }
+ ],
+ "Month_4": [
+  {
+   "section": "Upper Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Arm Circles",
+     "exercises": [
+      "Arm Circles",
+      "Arm Circles"
+     ],
+     "note": "\"warm up\""
+    },
+    {
+     "type": "single",
+     "name": "Superband Dislocates"
+    },
+    {
+     "type": "single",
+     "name": "Band Pull Apart"
+    },
+    {
+     "type": "single",
+     "name": "Ipsilateral Bird Dog"
+    },
+    {
+     "type": "single",
+     "name": "Cat-Cow Pose"
+    }
+   ]
+  },
+  {
+   "section": "Upper Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Standing Back Extension And Flexion",
+      "Lat and Shoulder Stretch",
+      "Tricep Stretch"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 1,
+     "label": "Superset",
+     "exercises": [
+      "Running",
+      "Walking"
+     ],
+     "note": "\"Run for 1 mile and then walk at a faster pace for 10 mins\""
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 1,
+     "label": "Dynamic Warm Up",
+     "exercises": [
+      "Hamstring Foam Rolling",
+      "Glute Foam Rolling",
+      "Peroneal Foam Rolling",
+      "Quad Foam Rolling",
+      "Hip Flexor Stretch",
+      "Bodyweight Lunge",
+      "Fire Hydrant"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Pelvic Tuck"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Lying Hip and Glute Stretch",
+      "Standing Hip Flexor & Quad Stretch",
+      "Hamstring Stretch on Box",
+      "Standing Hamstring Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Stairmaster"
+    }
+   ]
+  },
+  {
+   "section": "A: Upper Body (Push)",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Seated Dumbbell Press",
+      "Seated Dumbbell Lateral Raise"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Alternating Dumbbell Bench Press (high start)",
+      "Seated Dumbbell Tricep Extension"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Fly",
+      "Bench Dip"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "6 Way Shoulder Raise"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Flutter Kicks",
+      "Bench Plank Taps",
+      "Jumping Jacks"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "B: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Core Power - 23 min"
+    }
+   ]
+  },
+  {
+   "section": "C: Legs (Quad Focus)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Squat"
+    },
+    {
+     "type": "single",
+     "name": "Barbell Reverse Lunge"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Banded Front Squat",
+      "Banded Bodyweight Jump Squat"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Narrow Stance 45 Degree Leg Press",
+      "Goblet Squat Pulses"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Leg Extension Drop Sets"
+    }
+   ]
+  },
+  {
+   "section": "D: Rest / Pilates/ Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Pilates - Daily Stretch - 20 Min"
+    }
+   ]
+  },
+  {
+   "section": "E: Upper Body (Pull)",
+   "items": [
+    {
+     "type": "single",
+     "name": "T-Bar Row"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Neutral Grip Lat Pul Down",
+      "One Arm Cable Rear Delt Fly",
+      "Reverse Grip Cable Bicep Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Chest Supported Barbell Incline Row",
+      "Seated Bent Over Rear Delt Fly",
+      "Alternating Incline Dumbbell Bicep Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Bicycle Twisting",
+      "Jack Knife Crunch",
+      "Hollow Body Hold"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "F: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Core 20 min"
+    }
+   ]
+  },
+  {
+   "section": "G: Lower Body (Glute)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Barbell 1 1/4 Hip Thrust"
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "45 Degree Wide Stance Leg Press",
+      "Angled Leg Press, Sumo"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Kickstand Single Leg Kettlebell Deadlift",
+      "Pull Through"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Sumo Squat",
+      "Barbell Good Morning"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Machine Glute Kickback",
+      "Frog Pump, Dumbbell"
+     ]
+    }
+   ]
+  }
+ ],
+ "Month_5": [
+  {
+   "section": "Upper Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Arm Circles",
+     "exercises": [
+      "Arm Circles",
+      "Arm Circles"
+     ],
+     "note": "\"warm up\""
+    },
+    {
+     "type": "single",
+     "name": "Superband Dislocates"
+    },
+    {
+     "type": "single",
+     "name": "Band Pull Apart"
+    },
+    {
+     "type": "single",
+     "name": "Ipsilateral Bird Dog"
+    },
+    {
+     "type": "single",
+     "name": "Cat-Cow Pose"
+    }
+   ]
+  },
+  {
+   "section": "Upper Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Standing Back Extension And Flexion",
+      "Lat and Shoulder Stretch",
+      "Tricep Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Walking"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 1,
+     "label": "Dynamic Warm Up",
+     "exercises": [
+      "Hamstring Foam Rolling",
+      "Glute Foam Rolling",
+      "Peroneal Foam Rolling",
+      "Quad Foam Rolling",
+      "Hip Flexor Stretch",
+      "Bodyweight Lunge",
+      "Fire Hydrant"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Pelvic Tuck"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Lying Hip and Glute Stretch",
+      "Standing Hip Flexor & Quad Stretch",
+      "Hamstring Stretch on Box",
+      "Standing Hamstring Stretch"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 10,
+     "label": "Superset",
+     "exercises": [
+      "Treadmill Sprint",
+      "Walking"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "A: Upper Body (Push)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Push Press"
+    },
+    {
+     "type": "single",
+     "name": "Incline Barbell Bench Press"
+    },
+    {
+     "type": "single",
+     "name": "One Arm Seated Dumbbell Press"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Seated Arnold Press",
+      "Standing Dumbbell Front Raise"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Fly",
+      "Seated Dumbbell Tricep Extension"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Side Plank Leg Lift",
+      "Plank"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "B: Rest / Pilates / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Pilates - Total Core Ab Workout - 25 Min"
+    }
+   ]
+  },
+  {
+   "section": "C: Legs (Quad Focus)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Box Squat"
+    },
+    {
+     "type": "single",
+     "name": "Landmine Squat"
+    },
+    {
+     "type": "single",
+     "name": "Knee Raise Barbell Step Up"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Bulgarian Split Squat",
+      "Bulgarian Jump Squat"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Cable Squat",
+      "Leg Extension"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Wall Sit"
+    }
+   ]
+  },
+  {
+   "section": "D: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Morning - 20 min"
+    }
+   ]
+  },
+  {
+   "section": "E: Upper Body (Pull)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Barbell Bent Over Row"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "One Arm Dumbbell Bent Over Row",
+      "Zottman Bicep Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Chest Supported Barbell Incline Row",
+      "Concentration Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Machine Low Row",
+      "Machine Rear Delt Fly"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Russian Twist",
+      "Weighted Crunch",
+      "Hollow Body Hold"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "F: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Full Body Flow - 20 Min"
+    }
+   ]
+  },
+  {
+   "section": "G: Lower Body (Glute)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Angled Leg Press, Sumo"
+    },
+    {
+     "type": "single",
+     "name": "Single Leg Leg Press"
+    },
+    {
+     "type": "single",
+     "name": "Deficit Reverse Lunge"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Goblet Squat",
+      "Goblet Squat Pulses"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Cable Glute Kickback",
+      "Cable Side Lunge"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Banded Side Lying Clam"
+    }
+   ]
+  }
+ ],
+ "Month_6": [
+  {
+   "section": "Upper Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Arm Circles",
+     "exercises": [
+      "Arm Circles",
+      "Arm Circles"
+     ],
+     "note": "\"warm up\""
+    },
+    {
+     "type": "single",
+     "name": "Superband Dislocates"
+    },
+    {
+     "type": "single",
+     "name": "Band Pull Apart"
+    },
+    {
+     "type": "single",
+     "name": "Ipsilateral Bird Dog"
+    },
+    {
+     "type": "single",
+     "name": "Cat-Cow Pose"
+    }
+   ]
+  },
+  {
+   "section": "Upper Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Standing Back Extension And Flexion",
+      "Lat and Shoulder Stretch",
+      "Tricep Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Rowing Machine"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 1,
+     "label": "Dynamic Warm Up",
+     "exercises": [
+      "Hamstring Foam Rolling",
+      "Glute Foam Rolling",
+      "Peroneal Foam Rolling",
+      "Quad Foam Rolling",
+      "Hip Flexor Stretch",
+      "Bodyweight Lunge",
+      "Fire Hydrant"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Pelvic Tuck"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Lying Hip and Glute Stretch",
+      "Standing Hip Flexor & Quad Stretch",
+      "Hamstring Stretch on Box",
+      "Standing Hamstring Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Bike"
+    }
+   ]
+  },
+  {
+   "section": "A: Upper Body (Push)",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Machine Shoulder Press",
+      "Machine Lateral Raise"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Machine Chest Press",
+      "Dumbbell Fly"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Standing Rotational Shoulder Press",
+      "Single arm Lateral Raise with",
+      "Isometric Opposing Arm"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Squeeze Dumbbell Bench Press",
+      "Seated Dumbbell Tricep Extension"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Floor Windshield Wipers",
+      "Bench Lying Leg Raise",
+      "Jumping Jacks"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "B: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Core Power - 23 min"
+    }
+   ]
+  },
+  {
+   "section": "C: Legs (Quad Focus)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Squat"
+    },
+    {
+     "type": "single",
+     "name": "Dumbbell Walking Lunge"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Leg Press Full Range to Pulses",
+     "exercises": [
+      "Narrow Stance 45 Degree Leg Press",
+      "Leg Press"
+     ],
+     "note": "\"Complete narrow stance full reps then 15-20 pulses\""
+    },
+    {
+     "type": "single",
+     "name": "Goblet Squat to Reverse Lunge"
+    },
+    {
+     "type": "single",
+     "name": "Leg Extension"
+    },
+    {
+     "type": "single",
+     "name": "Mini Band Wide to Narrow Squat Jump"
+    }
+   ]
+  },
+  {
+   "section": "D: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Restorative - 30 min"
+    }
+   ]
+  },
+  {
+   "section": "E: Upper Body (Pull)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Landmine Back Row"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Seated Cable Row",
+      "Machine Back Extension"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Close Grip EZ Bar Bicep Curl",
+      "Inverted Row"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Plate Row",
+      "Plate Bicep Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Twisting Crunch",
+      "Body Saw Plank",
+      "Plank Jack"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "F: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Core Power - 23 min"
+    }
+   ]
+  },
+  {
+   "section": "G: Lower Body (Glute)",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Smith Machine Sumo Squat",
+      "Prisoner Jump Squat"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Standing Machine Leg Curl"
+    },
+    {
+     "type": "single",
+     "name": "Split Lunge into Single Leg Deadlift"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Knee Banded DB Hip Thrusts",
+      "Barbell Good Morning"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Machine Hip Abduction",
+      "Machine Hip Adduction"
+     ]
+    }
+   ]
+  }
+ ],
+ "Month_7": [
+  {
+   "section": "Upper Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Arm Circles",
+     "exercises": [
+      "Arm Circles",
+      "Arm Circles"
+     ],
+     "note": "\"warm up\""
+    },
+    {
+     "type": "single",
+     "name": "Superband Dislocates"
+    },
+    {
+     "type": "single",
+     "name": "Band Pull Apart"
+    },
+    {
+     "type": "single",
+     "name": "Ipsilateral Bird Dog"
+    },
+    {
+     "type": "single",
+     "name": "Cat-Cow Pose"
+    }
+   ]
+  },
+  {
+   "section": "Upper Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Standing Back Extension And Flexion",
+      "Lat and Shoulder Stretch",
+      "Tricep Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Rowing Machine"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 1,
+     "label": "Dynamic Warm Up",
+     "exercises": [
+      "Hamstring Foam Rolling",
+      "Glute Foam Rolling",
+      "Peroneal Foam Rolling",
+      "Quad Foam Rolling",
+      "Hip Flexor Stretch",
+      "Bodyweight Lunge",
+      "Fire Hydrant"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Pelvic Tuck"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Lying Hip and Glute Stretch",
+      "Standing Hip Flexor & Quad Stretch",
+      "Hamstring Stretch on Box",
+      "Standing Hamstring Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Bike"
+    }
+   ]
+  },
+  {
+   "section": "A: Upper Body (Push)",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Military Press",
+      "Banded Bent Over Rear Delt Fly"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Hex Press",
+      "Dumbbell Fly"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Seated Cuban Shoulder Press",
+      "Bent Over Dumbbell Tricep Kickback"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Decline Push Up",
+      "Bench Dip"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Jack Knife Crunch",
+      "Plank Pull Through",
+      "Plank"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "B: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Core Power - 23 min"
+    }
+   ]
+  },
+  {
+   "section": "C: Legs (Quad Focus)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Rear Foot Elevated Barbell Split Squat"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Lateral Lunge",
+      "Lateral Band Walk"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Squat",
+      "Dumbbell Goblet Squat"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Dumbbell Step Up"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Leg Extension",
+      "Machine Hip Abduction"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "D: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Restorative - 30 min"
+    }
+   ]
+  },
+  {
+   "section": "E: Upper Body (Pull)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Pendlay Row"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "High Row, Dumbbell",
+      "Zottman Bicep Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Behind the Neck Wide Grip Pull Down",
+      "One Arm Dumbbell Bent Over Row"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Straight Arm Pull Down",
+      "Cable Bicep Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Rotating Mountain Climber",
+      "Body Saw Plank",
+      "Plank Jack"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "F: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Core Power - 23 min"
+    }
+   ]
+  },
+  {
+   "section": "G: Lower Body (Glute)",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Banded Barbell Hip Thrust",
+      "Mini Band Hip Thrust"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Romanian Deadlift"
+    },
+    {
+     "type": "single",
+     "name": "Barbell Curtsy Lunge"
+    },
+    {
+     "type": "single",
+     "name": "Machine Lying Leg Curl"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Single Leg Glute Bridge",
+      "Butter\ufb02y Glute Bridge"
+     ]
+    }
+   ]
+  }
+ ],
+ "Month_8": [
+  {
+   "section": "Upper Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Arm Circles",
+     "exercises": [
+      "Arm Circles",
+      "Arm Circles"
+     ],
+     "note": "\"warm up\""
+    },
+    {
+     "type": "single",
+     "name": "Superband Dislocates"
+    },
+    {
+     "type": "single",
+     "name": "Band Pull Apart"
+    },
+    {
+     "type": "single",
+     "name": "Ipsilateral Bird Dog"
+    },
+    {
+     "type": "single",
+     "name": "Cat-Cow Pose"
+    }
+   ]
+  },
+  {
+   "section": "Upper Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Standing Back Extension And Flexion",
+      "Lat and Shoulder Stretch",
+      "Tricep Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Rowing Machine"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 1,
+     "label": "Dynamic Warm Up",
+     "exercises": [
+      "Hamstring Foam Rolling",
+      "Glute Foam Rolling",
+      "Peroneal Foam Rolling",
+      "Quad Foam Rolling",
+      "Hip Flexor Stretch",
+      "Bodyweight Lunge",
+      "Fire Hydrant"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Pelvic Tuck"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Lying Hip and Glute Stretch",
+      "Standing Hip Flexor & Quad Stretch",
+      "Hamstring Stretch on Box",
+      "Standing Hamstring Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Bike"
+    }
+   ]
+  },
+  {
+   "section": "A: Upper Body (Push)",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Bench Press",
+      "Standing Cable Fly"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Military Press",
+      "Leaning Cable Lateral Raise"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Incline Dumbbell Bench Press",
+      "Lying Dumbbell Rear Delt Fly"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Tricep Dip",
+      "Cable V-Bar Tricep Extension"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Hanging Leg Raise"
+    },
+    {
+     "type": "single",
+     "name": "Plank"
+    }
+   ]
+  },
+  {
+   "section": "B: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Core Power - 23 min"
+    }
+   ]
+  },
+  {
+   "section": "C: Legs (Quad Focus)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Front Squat to Bench"
+    },
+    {
+     "type": "single",
+     "name": "Single Leg Leg Press"
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Machine Hack Squat",
+      "Leg Extension"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Walking Lunge",
+      "Dumbbell Goblet Squat"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Bodyweight Sissy Squat",
+      "Wall Sit"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "D: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Restorative - 30 min"
+    }
+   ]
+  },
+  {
+   "section": "E: Upper Body (Pull)",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Seated Cable Row",
+      "Seated Hammer Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Tripod Row",
+      "Dumbbell Pullover"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "One Arm Cable Pull Down",
+      "Pull Up"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Cable Face Pull",
+      "Cable Crunch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Bicycle Twisting"
+    }
+   ]
+  },
+  {
+   "section": "F: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Core Power - 23 min"
+    }
+   ]
+  },
+  {
+   "section": "G: Lower Body (Glute)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Sumo Deadlift"
+    },
+    {
+     "type": "single",
+     "name": "Single Leg Dumbbell Hip Thrust"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Reverse Hyperextension",
+      "Frog Kicks"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "De\ufb01cit Reverse Lunge",
+      "Side Lying Leg Raise"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Cable Romanian Deadlift",
+      "Pull Through"
+     ]
+    }
+   ]
+  }
+ ],
+ "Month_9": [
+  {
+   "section": "Upper Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Arm Circles",
+     "exercises": [
+      "Arm Circles",
+      "Arm Circles"
+     ],
+     "note": "\"warm up\""
+    },
+    {
+     "type": "single",
+     "name": "Superband Dislocates"
+    },
+    {
+     "type": "single",
+     "name": "Band Pull Apart"
+    },
+    {
+     "type": "single",
+     "name": "Ipsilateral Bird Dog"
+    },
+    {
+     "type": "single",
+     "name": "Cat-Cow Pose"
+    }
+   ]
+  },
+  {
+   "section": "Upper Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Standing Back Extension And Flexion",
+      "Lat and Shoulder Stretch",
+      "Tricep Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Rowing Machine"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Warm Up",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 1,
+     "label": "Dynamic Warm Up",
+     "exercises": [
+      "Hamstring Foam Rolling",
+      "Glute Foam Rolling",
+      "Peroneal Foam Rolling",
+      "Quad Foam Rolling",
+      "Hip Flexor Stretch",
+      "Bodyweight Lunge",
+      "Fire Hydrant"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Pelvic Tuck"
+    }
+   ]
+  },
+  {
+   "section": "Lower Body Stretch & Cardio",
+   "items": [
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Lying Hip and Glute Stretch",
+      "Standing Hip Flexor & Quad Stretch",
+      "Hamstring Stretch on Box",
+      "Standing Hamstring Stretch"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Bike"
+    }
+   ]
+  },
+  {
+   "section": "A: Upper Body (Push)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Push Press"
+    },
+    {
+     "type": "single",
+     "name": "Incline Barbell Bench Press"
+    },
+    {
+     "type": "single",
+     "name": "EZ Bar Skullcrusher"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Standing Bent Over Dumbbell Rear Delt Fly",
+      "Bent Over Dumbbell Tricep Kickback"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Incline Dumbbell Bench Press",
+      "Incline Dumbbell Front Raise"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Rotating Mountain Climber"
+    }
+   ]
+  },
+  {
+   "section": "B: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Core Power - 23 min"
+    }
+   ]
+  },
+  {
+   "section": "C: Legs (Quad Focus)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Front Foot Elevated Dumbbell Split"
+    },
+    {
+     "type": "single",
+     "name": "Squat"
+    },
+    {
+     "type": "single",
+     "name": "Dumbbell Step Up"
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Lateral Lunge",
+      "Bodyweight Lateral Lunge"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Goblet Squat",
+      "Single Leg Leg Extension"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Machine Hip Adduction"
+    }
+   ]
+  },
+  {
+   "section": "D: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Restorative - 30 min"
+    }
+   ]
+  },
+  {
+   "section": "E: Upper Body (Pull)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Reverse Grip Barbell Bent Over Row 4 sets"
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Landmine Back Row",
+      "Standing Alternating Dumbbell",
+      "Bicep Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 4,
+     "label": "Superset",
+     "exercises": [
+      "Wide Grip Pull Down",
+      "Ez Bar Bicep Curl"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Seated Cable Row",
+      "Straight Arm Pull Down"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Kettlebell Halo"
+    }
+   ]
+  },
+  {
+   "section": "F: Rest / Yoga / Meditation",
+   "items": [
+    {
+     "type": "single",
+     "name": "Guided Meditation"
+    },
+    {
+     "type": "single",
+     "name": "Yoga - Core Power - 23 min"
+    }
+   ]
+  },
+  {
+   "section": "G: Lower Body (Glute)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Barbell Hip Thrust"
+    },
+    {
+     "type": "single",
+     "name": "Straight Leg Deadlift"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Resistance band sumo squat",
+      "Diagonal Band Walk"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Single Leg Dumbbell Deadlift",
+      "Standing Glute Kickback"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Banded Side Lying Clam",
+      "Rainbow Leg Lift"
+     ]
+    }
+   ]
+  }
+ ],
+ "Month_29": [
+  {
+   "section": "Guided Meditation for Positive Energy",
+   "items": []
+  },
+  {
+   "section": "Lower (Hamstring/Glute)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Kettlebell Sumo Deadlift"
+    },
+    {
+     "type": "single",
+     "name": "Banded DB Good Morning to Squat"
+    },
+    {
+     "type": "single",
+     "name": "Kettlebell Lateral Step Up"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Single Arm Kickstand Deadlift",
+      "Alternating Lateral Deadlift Hinge"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Laying Hamstring Curl"
+    },
+    {
+     "type": "single",
+     "name": "Machine - Glute Kickback"
+    }
+   ]
+  },
+  {
+   "section": "Lower (Quads)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Diagonal Walking Lunge"
+    },
+    {
+     "type": "single",
+     "name": "Elevated Heel Smith Machine Squat"
+    },
+    {
+     "type": "single",
+     "name": "Smith Machine Step-up"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Lateral Lunge with Curl",
+      "Lateral Lunge Plate Drag"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Squat Jump",
+      "Squat Pulse"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "This will maximize your workouts/lean muscle gains, and we want to be as efficient as possible!",
+   "items": []
+  },
+  {
+   "section": "Lower Body Dynamic Warm-Up",
+   "items": [
+    {
+     "type": "single",
+     "name": "Foam Roller Side Glute"
+    },
+    {
+     "type": "single",
+     "name": "Foam Roller Lower Back"
+    },
+    {
+     "type": "single",
+     "name": "Foam Roller Quadricep"
+    },
+    {
+     "type": "single",
+     "name": "Foam Roller Calf"
+    },
+    {
+     "type": "single",
+     "name": "Foam Roller Single Leg Hamstring"
+    },
+    {
+     "type": "single",
+     "name": "Dynamic Hip Flexor Stretch"
+    },
+    {
+     "type": "single",
+     "name": "Bird Dog"
+    },
+    {
+     "type": "single",
+     "name": "Glute Side Circle"
+    },
+    {
+     "type": "single",
+     "name": "Pelvic Tuck"
+    },
+    {
+     "type": "single",
+     "name": "Reverse Dislocates"
+    }
+   ]
+  },
+  {
+   "section": "muscular imbalances.",
+   "items": []
+  },
+  {
+   "section": "Lower Body Static Stretch/Cool Down",
+   "items": [
+    {
+     "type": "single",
+     "name": "Static Hip Flexor Stretch"
+    },
+    {
+     "type": "single",
+     "name": "Static Pigeon Stretch"
+    },
+    {
+     "type": "single",
+     "name": "Static Quadricep Stretch"
+    },
+    {
+     "type": "single",
+     "name": "Static Quadricep Stretch"
+    },
+    {
+     "type": "single",
+     "name": "Static Proximal Hamstring Stretch"
+    }
+   ]
+  },
+  {
+   "section": "10) Netflix and Chill ;)",
+   "items": []
+  },
+  {
+   "section": "REST/ACTIVE REST DAY",
+   "items": []
+  },
+  {
+   "section": "Upper Body (Pull)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Pendlay Row"
+    },
+    {
+     "type": "single",
+     "name": "Barbell High Pull"
+    },
+    {
+     "type": "single",
+     "name": "Kettlebell Romanian Deadlift To Bent Over"
+    },
+    {
+     "type": "single",
+     "name": "Dumbbell Alternating Bicep Curl"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Bent over Low Row to High",
+      "Band Plank Row"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Cable High-Low Chop"
+    }
+   ]
+  },
+  {
+   "section": "Upper Body (Push)",
+   "items": [
+    {
+     "type": "single",
+     "name": "Barbell Overhead Press"
+    },
+    {
+     "type": "single",
+     "name": "Barbell Bench Press"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Seated Shoulder Press",
+      "Dumbbell Seated Tricep Kickbacks"
+     ]
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Dumbbell Incline Alternating Chest Press",
+      "Incline Bench Lateral Raise"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Bench Tricep Dip"
+    },
+    {
+     "type": "superset",
+     "rounds": 3,
+     "label": "Superset",
+     "exercises": [
+      "Side Plank Hip Dip",
+      "Ab Crunch"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "This will maximize your workouts/lean muscle gains, and we want to be as efficient as possible!",
+   "items": []
+  },
+  {
+   "section": "Upper Body Dynamic Warm-Up",
+   "items": [
+    {
+     "type": "single",
+     "name": "Arm Circle"
+    },
+    {
+     "type": "single",
+     "name": "Pass Through"
+    },
+    {
+     "type": "superset",
+     "rounds": 2,
+     "label": "Superset",
+     "exercises": [
+      "Superband Overhead Lat Pull Apart",
+      "Superband Pull Apart"
+     ]
+    },
+    {
+     "type": "single",
+     "name": "Bird Dog"
+    },
+    {
+     "type": "single",
+     "name": "Kneeling Push Up"
+    },
+    {
+     "type": "single",
+     "name": "High Plank"
+    }
+   ]
+  },
+  {
+   "section": "muscular imbalances.",
+   "items": []
+  },
+  {
+   "section": "Upper Body Static Stretching and Cool Down",
+   "items": [
+    {
+     "type": "single",
+     "name": "Forward Fold Stretch"
+    },
+    {
+     "type": "single",
+     "name": "Static Lat and Tricep Stretch"
+    },
+    {
+     "type": "single",
+     "name": "Static Oblique and Lat Stretch"
+    },
+    {
+     "type": "single",
+     "name": "Static Forearm Stretch"
+    }
+   ]
+  },
+  {
+   "section": "Yoga Core",
+   "items": []
+  },
+  {
+   "section": "Yoga Joy",
+   "items": [
+    {
+     "type": "single",
+     "name": "Yoga Vinyasa Flow"
+    }
+   ]
+  }
+ ]
+}
